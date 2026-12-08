@@ -153,3 +153,22 @@ Thumbs.db
 /GITHUB_PREPUBLICATION_TEST_REPORT.md
 /GITHUB_PUBLICATION_PLAN.md
 /GITHUB_FINAL_LOCAL_FIX_REPORT.md
+
+# Academic portfolio documentation
+!/README_TR.md
+!/docs/
+!/docs/RESEARCH.md
+!/docs/ARCHITECTURE.md
+!/docs/MODEL_SETUP.md
+!/docs/LIMITATIONS.md
+
+# Reviewed aggregate portfolio visuals
+!/assets/screenshots/
+!/assets/screenshots/06_error_analysis.png
+!/assets/screenshots/baseline_confusion_matrices.png
+
+# Reviewed dashboard screenshot
+!/assets/screenshots/01_dashboard.png
+
+# Technical validation documentation
+!/docs/VALIDATION.md
