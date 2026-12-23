@@ -94,7 +94,9 @@ Source code, selected experiment outputs and the logo are tracked. Model checkpo
 
 ## Academic context
 
-Group research project, Fırat University, Computer Engineering, 2026. The research manuscript and patient-image figures are not included in this documentation package. Publication and redistribution permissions must be confirmed separately.
+Collaborative research project, Fırat University, Computer Engineering, 2026.
+
+The research manuscript was revised on 23 December 2026, with Turkish and English versions prepared. The [research results](docs/RESEARCH.md) have been checked against the revised manuscript. The full manuscript and patient-image figures are not distributed in this repository. Publication and redistribution permissions must be confirmed separately; no journal acceptance or publication is claimed.
 
 ## Application Dashboard
 
