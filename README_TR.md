@@ -48,15 +48,19 @@ py -3.12 -m venv .venv
 
 Tarayıcıda http://localhost:8501 adresini açın. Model ağırlıkları iki mevcut Release üzerinden sağlanır; veri kümeleri kaynak ağacına dahil değildir. Örnek düzeyindeki raporlar mevcut ağaçtan çıkarılmıştır ancak eski Git geçmişinde bulunur. Paylaşım izinleri ayrıca doğrulanmalıdır. Ayrıntılı deney tabloları ve sınırlamalar yukarıdaki dokümantasyon bağlantılarındadır.
 
-## Uygulama Ana Ekrani
+## Araştırma güncellemesi
 
-Goruntu yukleme, navigasyon ve akademik kullanim uyarisi.
+23 Aralık 2026 tarihinde araştırma makalesi revize edilmiş, Türkçe ve İngilizce sürümleri hazırlanmıştır. [Araştırma sonuçları](docs/RESEARCH.md) revize makaleyle karşılaştırılmıştır. Makalenin tam metni bu depoda paylaşılmamaktadır. Yayımlama ve yeniden dağıtım izinleri ayrıca doğrulanmalıdır; dergi kabulü veya yayını iddia edilmemektedir.
+
+## Uygulama Ana Ekranı
+
+Görüntü yükleme, navigasyon ve akademik kullanım uyarısı.
 
 ![Pneumonia AI Ana Ekran](assets/screenshots/01_dashboard.png)
 
-## Teknik Dogrulama
+## Teknik Doğrulama
 
 Sekiz modelin tamaminda temiz ortam kurulumu, indirme,
-SHA-256 ve sentetik girdi ile calistirma testleri basarili oldu.
+SHA-256 ve sentetik girdi ile çalıştırma testleri başarılı oldu.
 
-[Teknik dogrulama raporu](docs/VALIDATION.md)
+[Teknik doğrulama raporu](docs/VALIDATION.md)
