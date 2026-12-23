@@ -4,7 +4,7 @@
 
 **Deep learning for pediatric chest radiograph classification and lung segmentation**
 
-[Türkçe](README_TR.md) · [Research](docs/RESEARCH.md) · [Architecture](docs/ARCHITECTURE.md) · [Model setup](docs/MODEL_SETUP.md) · [Limitations](docs/LIMITATIONS.md)
+[Türkçe](README_TR.md) · [Manuscript status](#academic-context) · [Research](docs/RESEARCH.md) · [Architecture](docs/ARCHITECTURE.md) · [Model setup](docs/MODEL_SETUP.md) · [Limitations](docs/LIMITATIONS.md)
 
 An academic computer vision project developed at Fırat University. It investigates how lung segmentation and masking affect three-class classification (NORMAL, BACTERIAL, VIRAL), and integrates trained models into a Streamlit research interface.
 
@@ -21,7 +21,9 @@ An academic computer vision project developed at Fırat University. It investiga
 | U-Net V3 Shenzhen mean Dice | 0.9500 |
 | Original + B3 ensemble test accuracy | 80.83% |
 
-These are separate experimental protocols, not a single benchmark. The test set was previously examined; patient-level independence is not established.
+The classification test set contains 960 images and the ablation validation set contains 875 images. These are separate experimental protocols, not a single benchmark. The test set was previously examined; patient-level independence is not established.
+
+**Key finding:** In the common ablation validation protocol, hard masking reduced accuracy from 79.89% (original) to 63.31% (B2). The equal-weight Original + B3 ensemble reached 80.34% validation accuracy. On the fixed ensemble test protocol, it reached 80.83% versus 80.21% for the original branch; statistical superiority was not established. Improved lung-mask overlap does not necessarily improve classification. See [the complete experimental summary](docs/RESEARCH.md).
 
 ## Engineering and research features
 
@@ -95,6 +97,8 @@ Source code, selected experiment outputs and the logo are tracked. Model checkpo
 ## Academic context
 
 Collaborative research project, Fırat University, Computer Engineering, 2026.
+
+**Manuscript title:** *Multi-Class Pneumonia Classification in Pediatric Chest Radiographs: Effects of Segmentation and Masking.*
 
 The research manuscript was revised on 23 December 2026, with Turkish and English versions prepared. The [research results](docs/RESEARCH.md) have been checked against the revised manuscript. The full manuscript and patient-image figures are not distributed in this repository. Publication and redistribution permissions must be confirmed separately; no journal acceptance or publication is claimed.
 
