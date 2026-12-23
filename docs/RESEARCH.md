@@ -1,6 +1,6 @@
 # Research results
 
-Recorded results from the December 2026 V7.1 group manuscript, not a new training run. The manuscript itself is not distributed here.
+Recorded experimental results checked against the revised manuscript (23 December 2026, V12; Turkish and English versions). This documentation update is not a new training run or independent validation. The full manuscript is not distributed here; no journal acceptance or publication is claimed.
 
 ## Classification dataset
 
